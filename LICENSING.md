@@ -62,6 +62,8 @@ Data and datasets require a separate review and license decision for each collec
 
 CC BY 4.0 must not be presumed to cover a dataset merely because it accompanies research documentation. Data with unresolved rights, privacy, or contractual conditions must remain unpublished or access-restricted pending review.
 
+For the operational dataset and third-party publication review, see [`DATA_AND_THIRD_PARTY_MATERIALS.md`](DATA_AND_THIRD_PARTY_MATERIALS.md).
+
 ## 7. HEX identity, marks, and affiliation
 
 The HEX and K-SWJ-HEX names and associated marks, and the HEX visual identity—including original logos, distinctive compositions, and apple-motif artwork—are reserved unless expressly authorized in writing.
