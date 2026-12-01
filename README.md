@@ -128,16 +128,21 @@ The visual language is intentionally restrained: symbols carry meaning and are n
 
 ## ❦ Licensing & Rights
 
-HEX uses differentiated licensing. Do not assume that every file in this repository has the same license.
+HEX uses differentiated licensing. No single license covers every repository item.
 
-- **Software expressly designated as open:** Apache License 2.0 — see [`LICENSE-APACHE`](LICENSE-APACHE).
-- **Original research and documentation expressly designated as open:** CC BY 4.0 — see [`LICENSE-DOCUMENTATION.md`](LICENSE-DOCUMENTATION.md).
-- **Creative works, mixed-format notebooks, diagrams, third-party material, and reserved deliverables:** check their individual notices or agreements.
-- **HEX name, marks, logos, and institutional identity:** reserved; no trademark license is granted by the software or documentation licenses.
+- **Software designated as open:** Apache License 2.0 — see [`LICENSE-APACHE`](LICENSE-APACHE).
+- **Original research and documentation designated as open:** CC BY 4.0 — see [`LICENSE-DOCUMENTATION.md`](LICENSE-DOCUMENTATION.md).
+- **Publications and creative works:** declared individually as all rights reserved, CC BY-NC-ND 4.0, or CC BY 4.0.
+- **Reserved or commissioned materials:** separate written agreement or permission.
+- **Third-party materials:** remain under their original license or permission terms.
+- **Datasets:** terms and permissions defined per dataset after rights, provenance, privacy, and contractual review.
+- **HEX and K-SWJ-HEX marks, and the visual identity (logos and motifs):** reserved; content licenses do not grant brand-use rights.
 
-See [`LICENSING.md`](LICENSING.md) for the scope map and [`CONTRIBUTING.md`](CONTRIBUTING.md) for open and agreement-based contribution pathways. Software contributions require DCO 1.1 sign-off (`git commit -s`). For research and documentation contributions, submit an explicit rights-and-license confirmation with the pull request.
+**Default rule:** if a work has no explicit license or permission notice, all rights are reserved by its applicable rights holder. A file's presence in this repository does not by itself grant reuse permission.
 
-Apache-2.0 and CC BY 4.0 permit commercial reuse of the materials they cover, subject to their respective terms. Reserved materials may be governed by separate written agreements. Rights remain with their respective holders; contributions are not automatically assigned to HEX or its maintainer.
+See [`LICENSING.md`](LICENSING.md) for the complete rights map and [`CONTRIBUTING.md`](CONTRIBUTING.md) for contribution pathways. Software contributions require DCO 1.1 sign-off (`git commit -s`); non-code contributions require explicit rights-and-license confirmation.
+
+Apache-2.0 and CC BY 4.0 permit commercial reuse of the material they cover, subject to their terms. CC BY-NC-ND 4.0 permits only non-commercial sharing of unadapted material with attribution. Reserved materials may be governed by separate agreements. Rights remain with their respective holders; contributions are not automatically assigned to HEX or its maintainer.
 
 ## ❦ Possible Development Stages
 
@@ -161,7 +166,4 @@ The immediate priority is **not to maximize functionality**, but to determine wh
 
 ---
 
-
----
-
-**Documentation notice:** Original text in this README is licensed under [CC BY 4.0](LICENSE-DOCUMENTATION.md), excluding HEX names, marks, visual identity, diagrams, creative assets, third-party material, and any content separately identified. Software has separate licensing terms.
+**Documentation notice:** Original explanatory text in this README is licensed under CC BY 4.0 only to the extent expressly designated by this notice and excluding the HEX and K-SWJ-HEX marks, visual identity, original logo and apple-motif artwork, diagrams and creative assets not expressly designated, third-party material, and any content separately identified. See [`LICENSE-DOCUMENTATION.md`](LICENSE-DOCUMENTATION.md).
