@@ -135,7 +135,7 @@ HEX uses differentiated licensing. Do not assume that every file in this reposit
 - **Creative works, mixed-format notebooks, diagrams, third-party material, and reserved deliverables:** check their individual notices or agreements.
 - **HEX name, marks, logos, and institutional identity:** reserved; no trademark license is granted by the software or documentation licenses.
 
-See [`LICENSING.md`](LICENSING.md) for the scope map and [`CONTRIBUTING.md`](CONTRIBUTING.md) for open and agreement-based contribution pathways. Open contributions require DCO 1.1 sign-off (`git commit -s`).
+See [`LICENSING.md`](LICENSING.md) for the scope map and [`CONTRIBUTING.md`](CONTRIBUTING.md) for open and agreement-based contribution pathways. Software contributions require DCO 1.1 sign-off (`git commit -s`). For research and documentation contributions, submit an explicit rights-and-license confirmation with the pull request.
 
 Apache-2.0 and CC BY 4.0 permit commercial reuse of the materials they cover, subject to their respective terms. Reserved materials may be governed by separate written agreements. Rights remain with their respective holders; contributions are not automatically assigned to HEX or its maintainer.
 
@@ -160,3 +160,8 @@ The immediate priority is **not to maximize functionality**, but to determine wh
 ᛝ **HEX begins.** ᡕᠵデᡁ᠊╾━ **WELKUM** 𒄆
 
 ---
+
+
+---
+
+**Documentation notice:** Original text in this README is licensed under [CC BY 4.0](LICENSE-DOCUMENTATION.md), excluding HEX names, marks, visual identity, diagrams, creative assets, third-party material, and any content separately identified. Software has separate licensing terms.
