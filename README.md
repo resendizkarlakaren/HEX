@@ -140,7 +140,7 @@ HEX uses differentiated licensing. No single license covers every repository ite
 
 **Default rule:** if a work has no explicit license or permission notice, all rights are reserved by its applicable rights holder. A file's presence in this repository does not by itself grant reuse permission.
 
-See [`LICENSING.md`](LICENSING.md) for the complete rights map and [`CONTRIBUTING.md`](CONTRIBUTING.md) for contribution pathways. Software contributions require DCO 1.1 sign-off (`git commit -s`); non-code contributions require explicit rights-and-license confirmation.
+See [`LICENSING.md`](LICENSING.md) for the complete rights map, [`DATA_AND_THIRD_PARTY_MATERIALS.md`](DATA_AND_THIRD_PARTY_MATERIALS.md) for dataset and third-party review, and [`CONTRIBUTING.md`](CONTRIBUTING.md) for contribution pathways. Software contributions require DCO 1.1 sign-off (`git commit -s`); non-code contributions require explicit rights-and-license confirmation.
 
 Apache-2.0 and CC BY 4.0 permit commercial reuse of the material they cover, subject to their terms. CC BY-NC-ND 4.0 permits only non-commercial sharing of unadapted material with attribution. Reserved materials may be governed by separate agreements. Rights remain with their respective holders; contributions are not automatically assigned to HEX or its maintainer.
 
