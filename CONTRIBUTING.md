@@ -1,0 +1,54 @@
+# ❦ Contributing to HEX
+
+Thank you for your interest in contributing to HEX.
+
+HEX currently accepts contributions through two pathways.
+
+## 1. Open contributions
+
+Open contributions may include software, research, documentation, tests, issue reports, and technical improvements.
+
+Before submitting:
+
+1. Check the license and scope notice for the files you are changing.
+2. Confirm that you have the right to submit the material under the applicable license.
+3. Do not submit confidential information, personal data, or third-party material without the required rights and permissions.
+4. Keep changes focused and describe their purpose and provenance.
+5. Sign off every commit using the Developer Certificate of Origin (DCO) 1.1.
+
+Use:
+
+```bash
+git commit -s -m "type: concise description"
+```
+
+The sign-off adds a certification line to the commit message. It does not transfer copyright to HEX or its maintainer.
+
+The DCO text is included in the `DCO` file. The sign-off is required for contributions submitted through the open contribution pathway.
+
+## 2. Agreement-based contributions
+
+Commissioned work, confidential research, institutional deliverables, jointly funded development, and other special arrangements must be discussed before submission.
+
+A separate written agreement may define:
+
+- Ownership and authorship.
+- License and permitted reuse.
+- Commercial exploitation and compensation.
+- Publication, confidentiality, and embargoes.
+- Attribution and acknowledgements.
+- Delivery, maintenance, and access.
+
+Do not submit agreement-restricted material through the public contribution pathway until the applicable terms have been agreed.
+
+## 3. Review and acceptance
+
+Submitting a contribution does not guarantee acceptance or inclusion. HEX may review technical quality, provenance, licensing compatibility, security, privacy, and alignment with project scope.
+
+Accepted contributions remain subject to the license assigned to the relevant component and the rights retained by their respective holders.
+
+## 4. Questions
+
+Open a repository issue for general contribution questions. For confidential or agreement-based proposals, request a private discussion through an appropriate contact channel.
+
+❦ Thank you for helping build an open, traceable, and sustainable research commons.
