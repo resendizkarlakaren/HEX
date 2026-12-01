@@ -12,7 +12,7 @@ Before submitting:
 
 1. Check the license and scope notice for the files you are changing.
 2. Confirm that you have the right to submit the material under the applicable license.
-3. Do not submit confidential information, personal data, or third-party material without the required rights and permissions.
+3. Do not submit confidential information, personal data, datasets, or third-party material without the required rights and permissions.
 4. Keep changes focused and describe their purpose and provenance.
 5. Sign off every software-contribution commit using the Developer Certificate of Origin (DCO) 1.1. For non-code research or documentation contributions, provide an explicit written confirmation that you have the right to submit the material under the license identified for that contribution.
 
@@ -28,7 +28,7 @@ The DCO text is included in the `DCO` file. The sign-off is required for softwar
 
 ## 2. Agreement-based contributions
 
-Commissioned work, confidential research, institutional deliverables, jointly funded development, and other special arrangements must be discussed before submission.
+Commissioned work, confidential research, institutional deliverables, datasets supplied under restricted terms, jointly funded development, and other special arrangements must be discussed before submission.
 
 A separate written agreement may define:
 
@@ -37,17 +37,21 @@ A separate written agreement may define:
 - Commercial exploitation and compensation.
 - Publication, confidentiality, and embargoes.
 - Attribution and acknowledgements.
-- Delivery, maintenance, and access.
+- Delivery, maintenance, access, and data handling.
 
 Do not submit agreement-restricted material through the public contribution pathway until the applicable terms have been agreed.
 
 ## 3. Review and acceptance
 
-Submitting a contribution does not guarantee acceptance or inclusion. HEX may review technical quality, provenance, licensing compatibility, security, privacy, and alignment with project scope.
+Submitting a contribution does not guarantee acceptance or inclusion. HEX may review technical quality, provenance, licensing compatibility, security, privacy, data permissions, and alignment with project scope.
 
-Accepted contributions remain subject to the license assigned to the relevant component and the rights retained by their respective holders.
+Accepted contributions remain subject to the license assigned to the relevant component and the rights retained by their respective holders. No contribution is presumed to be assigned to HEX or its maintainer.
 
-## 4. Questions
+## 4. Default rule
+
+A contribution without an explicit license or permission notice remains under all rights reserved by its applicable rights holder. Submission to an issue tracker, discussion, or repository does not by itself grant permission for public redistribution or relicensing.
+
+## 5. Questions
 
 Open a repository issue for general contribution questions. For confidential or agreement-based proposals, request a private discussion through an appropriate contact channel.
 
