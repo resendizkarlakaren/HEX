@@ -1,6 +1,6 @@
 # ❦ HEX — Visual Identity Guide
 
-**Version:** 0.1 — Working Draft  
+**Version:** 0.2 — Working Draft  
 **Date:** 1 December 2026  
 **Scope:** HEX ecosystem and public project documentation
 
@@ -91,17 +91,22 @@ Individual projects may introduce additional visual elements, provided they do n
 
 ## 7. Relationship to intellectual property
 
-This guide documents visual conventions; it does not itself grant a license to HEX marks, logos, or other identity assets.
+The HEX and K-SWJ-HEX names and associated marks, and the HEX visual identity—including original logos, distinctive compositions, and apple-motif artwork—are reserved unless expressly authorized in writing.
 
-Software and documentation licenses do not automatically grant trademark or brand-use permission. Use of the HEX name and identity remains subject to the project's separate brand policy.
+This statement concerns the visual system and original brand assets; it does not claim exclusive ownership of ordinary Unicode characters or common symbols merely because they appear in the system.
 
-## 8. Status and revision
+This guide documents visual conventions; it does not itself grant a license to brand assets. Software and documentation licenses do not automatically grant trademark or brand-use permission.
+
+This reservation statement records the project's position but is not itself a trademark registration. Registration and associated rights must be assessed separately under applicable law.
+
+## 8. Default rights and third-party materials
+
+If a visual asset has no explicit license or permission notice, all rights are reserved by its applicable rights holder. Third-party images, fonts, photographs, illustrations, and other assets remain subject to their original terms and are not relicensed by this guide.
+
+## 9. Status and revision
 
 This is a working guide. It may be expanded when approved apple artwork, logo files, color references, typography, and layout specifications are formally adopted.
 
 **Core principle:** Visual consistency should make HEX recognizable while preserving the clarity, autonomy, and experimental character of its work.
 
-
----
-
-**Documentation notice:** The original text of this guide is licensed under [CC BY 4.0](LICENSE-DOCUMENTATION.md). This notice does not license the HEX name, `❦` emblem, `➜` notation as part of the brand identity, `𖣂` mark, logos, apple motif artwork, graphic assets, or other trademarks and visual identity elements, which remain reserved unless separately authorized. Third-party material is excluded.
+**Documentation notice:** The original text of this guide is licensed under CC BY 4.0 only to the extent expressly designated by this notice. The HEX and K-SWJ-HEX marks, logos, distinctive visual compositions, apple-motif artwork, and third-party assets are excluded.
