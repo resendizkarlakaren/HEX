@@ -100,3 +100,8 @@ Software and documentation licenses do not automatically grant trademark or bran
 This is a working guide. It may be expanded when approved apple artwork, logo files, color references, typography, and layout specifications are formally adopted.
 
 **Core principle:** Visual consistency should make HEX recognizable while preserving the clarity, autonomy, and experimental character of its work.
+
+
+---
+
+**Documentation notice:** The original text of this guide is licensed under [CC BY 4.0](LICENSE-DOCUMENTATION.md). This notice does not license the HEX name, `❦` emblem, `➜` notation as part of the brand identity, `𖣂` mark, logos, apple motif artwork, graphic assets, or other trademarks and visual identity elements, which remain reserved unless separately authorized. Third-party material is excluded.
