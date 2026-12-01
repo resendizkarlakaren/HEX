@@ -17,7 +17,7 @@ HEX uses differentiated licensing. No single license should be assumed to cover 
 
 ## Scope of the files in this repository
 
-- `LICENSE` contains the unmodified Apache License 2.0 terms. It applies only to original software files expressly designated as Apache-2.0 by a file-level notice or an applicable directory-level notice.
+- `LICENSE-APACHE` contains the unmodified Apache License 2.0 terms. It applies only to original software files expressly designated as Apache-2.0 by a file-level notice or an applicable directory-level notice.
 - `LICENSE-DOCUMENTATION.md` identifies the CC BY 4.0 terms for original text-based research and documentation expressly designated under that license.
 - Mixed-format notebooks, diagrams, images, illustrations, creative works, and third-party materials are not automatically covered by either license. They require a file-level notice or separate rights review.
 - The presence of a license file does not transfer ownership of contributions to the maintainer.
