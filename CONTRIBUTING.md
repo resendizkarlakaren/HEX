@@ -14,7 +14,7 @@ Before submitting:
 2. Confirm that you have the right to submit the material under the applicable license.
 3. Do not submit confidential information, personal data, or third-party material without the required rights and permissions.
 4. Keep changes focused and describe their purpose and provenance.
-5. Sign off every commit using the Developer Certificate of Origin (DCO) 1.1.
+5. Sign off every software-contribution commit using the Developer Certificate of Origin (DCO) 1.1. For non-code research or documentation contributions, provide an explicit written confirmation that you have the right to submit the material under the license identified for that contribution.
 
 Use:
 
@@ -24,7 +24,7 @@ git commit -s -m "type: concise description"
 
 The sign-off adds a certification line to the commit message. It does not transfer copyright to HEX or its maintainer.
 
-The DCO text is included in the `DCO` file. The sign-off is required for contributions submitted through the open contribution pathway.
+The DCO text is included in the `DCO` file. The sign-off is required for software contributions submitted through the open contribution pathway. DCO 1.1 is not a substitute for the rights-and-license confirmation required for non-code materials.
 
 ## 2. Agreement-based contributions
 
