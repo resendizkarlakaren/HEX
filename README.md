@@ -130,7 +130,7 @@ The visual language is intentionally restrained: symbols carry meaning and are n
 
 HEX uses differentiated licensing. Do not assume that every file in this repository has the same license.
 
-- **Software expressly designated as open:** Apache License 2.0 — see [`LICENSE`](LICENSE).
+- **Software expressly designated as open:** Apache License 2.0 — see [`LICENSE-APACHE`](LICENSE-APACHE).
 - **Original research and documentation expressly designated as open:** CC BY 4.0 — see [`LICENSE-DOCUMENTATION.md`](LICENSE-DOCUMENTATION.md).
 - **Creative works, mixed-format notebooks, diagrams, third-party material, and reserved deliverables:** check their individual notices or agreements.
 - **HEX name, marks, logos, and institutional identity:** reserved; no trademark license is granted by the software or documentation licenses.
