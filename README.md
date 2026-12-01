@@ -119,6 +119,17 @@ Each branch is associated with a language or tool that reinforces its conceptual
 
 A useful formalism should allow a phenomenon to be represented with fewer arbitrary assumptions while preserving the distinctions necessary for its transformation.
 
+## ❦ Visual Identity
+
+HEX uses a recurring visual grammar to support recognition and navigation across its documentation. The current conventions are recorded in [`HEX_VISUAL_IDENTITY.md`](HEX_VISUAL_IDENTITY.md).
+
+❦ marks section identity.  
+➜ marks direction, transition, and sequence.  
+𖣂 identifies the HEX reference nucleus.  
+Λ identifies the foundations layer.
+
+The visual language is intentionally restrained: symbols carry meaning and are not used as arbitrary decoration.
+
 ## ❦ Possible Development Stages
 
  Phase I — Conceptualization
@@ -142,7 +153,7 @@ The immediate priority is **not to maximize functionality**, but to determine wh
 
 ## ❦ License
 
-License and contribution guidelines will be established as the project reaches a stable public-development stage.
+A differentiated licensing and contribution framework is under development. Until the applicable licenses and contribution terms are published, do not assume that repository content is available for reuse under an open license.
 
 ## ❦ Project Status
 
