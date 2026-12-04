@@ -1,103 +1,106 @@
-# HEX — Open Research Framework
+# HEX — Open Research Program
 
-**An evolving framework for knowledge, relations, transformations and collaborative inquiry.**
+**An evolving research program for relations, shared worlds, memory, agency and transformation.**
 
-HEX explores how perception, information, language, memory, relations and transformations can be represented, investigated and formalized across conceptual, computational and collaborative environments.
+HEX investigates the conditions under which diverse agents produce, maintain, transmit and transform shared worlds through relations among perception, information, language, memory, agency, coordination and structures.
 
-It brings together philosophical inquiry, conceptual modeling, computational experimentation and open research practices. Its architecture is designed to preserve the traceability and evolution of knowledge rather than present a finished theory or a closed system.
+It connects philosophical inquiry, conceptual modeling, computational experimentation and collaborative research. Its architecture is designed to preserve provenance and the evolution of knowledge rather than present a finished theory or a closed system.
 
-> Concepts ➜ Representation ➜ Operation ➜ Traceability ➜ Model ➜ Evidence
+> **Explicit · Auditable · Evolutionary**
 
 ---
 
 ## ❦ What is HEX?
 
-HEX is an open, experimental research framework for investigating how configurations and relations change, how those changes can be represented, and how representations can be examined through formal, computational and collaborative methods.
+HEX is an interdisciplinary research program. It asks how shared worlds emerge and persist, how differences become consequential, and how collective coordination can develop without erasing autonomy or plurality.
 
-The project is exploratory. Its materials have different levels of maturity: original notes, philosophical proposals, conceptual vocabularies, formal experiments, software artifacts and open questions. They should not be read as equally validated results.
+HEX does not assume that shared understanding requires identical perspectives. It investigates the conditions under which agents can relate, interpret, disagree and act together.
 
-## ❦ Why HEX?
+## ❦ Research framework
 
-HEX begins with questions about how worlds are experienced, how knowledge moves between people and artifacts, how language transforms experience into shareable forms, and how systems can change while preserving traceable continuity.
+The [HEX Research Framework v0.1](RESEARCH/HEX-RESEARCH-FRAMEWORK-v0.1.md) defines the program's object, central question, philosophical position, ethical commitments, research areas, methods, standards of rigor and initial pilot proposal.
 
-The project treats these as connected research questions rather than assuming they already have one universal explanation.
+The six initial research areas are:
 
-## ❦ Research orientation
+1. Genesis of Worlds
+2. Memory and Persistence
+3. Language and Coordination
+4. Distributed Agency
+5. Adaptive Structures
+6. Technologies for Collective Augmentation
 
-HEX works across several provisional areas:
+These areas are provisional. Their inclusion does not imply that every area has an active project or validated result.
 
-- Perception and world-formation
-- Relational ontology, fields and transformations
-- Language, semantics and transduction
-- Memory, artifacts and distributed cognition
-- Formal and computational modeling
-- Dynamic systems and patterns
-- Agency, ethics and cooperation
-- Institutional and socio-economic systems
-- Research infrastructure and reproducibility
-
-See [RESEARCH/RESEARCH-AREAS.md](RESEARCH/RESEARCH-AREAS.md), [RESEARCH/METHODS.md](RESEARCH/METHODS.md) and [RESEARCH/OPEN-QUESTIONS.md](RESEARCH/OPEN-QUESTIONS.md).
-
-## ❦ Foundations
+## ❦ Foundations and ethics
 
 The foundations are working documents, not a closed doctrine:
 
 - [Philosophical Foundations](FOUNDATIONS/PHILOSOPHICAL-FOUNDATIONS.md)
 - [Research Position](FOUNDATIONS/RESEARCH-POSITION.md)
 - [Principles](FOUNDATIONS/PRINCIPLES.md)
+- [Architecture Map](FOUNDATIONS/ARCHITECTURE.md)
 
-HEX distinguishes source material, interpretation, conceptual proposal, hypothesis, model and result. A metaphor is not a mechanism; a simulation is not, by itself, evidence that the simulated process occurs in nature.
+HEX distinguishes unity from uniformity and coordination from obedience. Autonomy, consent, attribution, refusal, privacy, meaningful participation and the distribution of benefits are design concerns, not decorative additions.
 
 ## ❦ Architecture
 
-The current repository contains several complementary environments:
+`Λ → FLUX → Sequences → RUN → Src → LIVE`
 
-| Environment | Working role |
-|---|---|
-| **Λ** | Foundational archive: assumptions, notes, intuitions, ethical explorations, graphs and interfaces |
-| **000-FLUX** | Conceptual design space: vocabulary, candidate principles, patterns, extracts and phenomena |
-| **000-LIVE** | Perceptive and interactive layer, including experimental runtime artifacts |
-| **000-RUN** | Execution, interpretation, experimentation and testing |
-| **Src** | Technical implementation materials within the current repository structure |
+This is a readable orientation, not a mandatory linear pipeline. **Interfaces** mediate perception, interpretation, communication and intervention across layers. The experimental runtime and Binder are documented as parts of the existing LIVE/runtime environment.
 
-A useful conceptual path is:
+See [Architecture Map](FOUNDATIONS/ARCHITECTURE.md) for the diagram, component boundaries, repository mapping and limitations. Existing technical directories remain intact; this explanatory layer does not authorize a reorganization.
 
-`Λ → FLUX → Sequences → RUN → Src → LIVE → Observation and feedback`
+## ❦ Research methods
 
-This path is an architectural heuristic, not a claim that every experiment follows a strict linear pipeline. The existing directories and their contents remain intact while this explanatory layer develops.
+HEX selects methods according to the type of question and claim:
 
-## ❦ Evolution and traceability
+- corpus and source analysis;
+- conceptual analysis and philosophical argument;
+- formal and mathematical modeling;
+- computational experimentation;
+- empirical and observational inquiry;
+- comparative, interdisciplinary and participatory research.
 
-HEX is an evolving body of work. Earlier formulations and experimental structures are part of its history and should remain discoverable.
+See [Research Areas](RESEARCH/RESEARCH-AREAS.md), [Methods](RESEARCH/METHODS.md) and [Open Questions](RESEARCH/OPEN-QUESTIONS.md).
 
-- [History](EVOLUTION/HISTORY.md) — source-based historical framework
-- [Concept Register](EVOLUTION/CONCEPT-REGISTER.md) — concepts, provenance and changing formulations
-- [Decision Log](EVOLUTION/DECISION-LOG.md) — architectural and methodological decisions
+A metaphor is not a mechanism. A simulation is not, by itself, evidence that a simulated process occurs in nature. Formal consistency does not establish empirical truth.
+
+## ❦ Traceability and evolution
+
+Git is the canonical system for documentary, conceptual, methodological and technical traceability under [ADR-0001](decisions/ADR-0001-git-as-canonical-traceability.md).
+
+Research records are organized in:
+
+- `concepts/` — concept register
+- `decisions/` — ADRs and decision log
+- `foundations/` — source register and Λ provenance
+- `hypotheses/` — hypotheses
+- `experiments/` — protocols and results
+- `questions/` — research questions
+
+The existing [Evolution History](EVOLUTION/HISTORY.md), [Concept Register](EVOLUTION/CONCEPT-REGISTER.md) and [Decision Log](EVOLUTION/DECISION-LOG.md) remain available as historical and explanatory records during this transition.
 
 The working rule is:
 
-**Preserve ➜ Inventory ➜ Relate ➜ Interpret ➜ Formalize ➜ Test ➜ Revise**
+**Preserve → Inventory → Relate → Interpret → Formalize → Test → Revise**
 
-Changes should add context rather than silently erase previous meanings. The repository's Git history remains part of the record.
+Changes should add context rather than silently erase earlier meanings. The Git history remains part of the research record.
 
-## ❦ Research and development conventions
+## ❦ Initial pilot
 
-- Conceptual clarity takes precedence over implementation volume.
-- Commits and decisions should be descriptive and traceable.
-- Experimental work should state assumptions, inputs, methods and limitations.
-- Results should be reproducible where the method permits.
-- Changes to the reference branch should follow review and appropriate validation.
-- Collaboration should respect attribution, consent, autonomy and the context of contributions.
+**FLUX-EXP-001 — When does a difference count?**
+
+A proposed computational pilot asks under what conditions a perturbation in a relational composition produces a distinguishable structural transformation. The protocol is not yet executed; no results are claimed.
 
 ## ❦ Project status
 
-**Experimental and evolving.** The foundations and research maps in this branch are initial working documents. The complete source corpus has not yet been exhaustively inventoried, and no claim is made that all concepts or models are validated.
+**Experimental and evolving.** The research framework and governance records are initial working documents. The complete source corpus has not yet been exhaustively inventoried. Existing concepts and technical artifacts have different maturity levels and must not be presented as equally validated.
 
 ## ❦ Contributing
 
-Contributions should identify the question being addressed, relevant sources, the proposed change and its epistemic status. Please preserve original wording when interpreting or revising earlier material, and document consequential decisions.
+Contributions should identify the question, relevant sources, proposed change, epistemic status and potential consequences. Preserve original wording when interpreting earlier materials. Respect attribution, consent, privacy, licenses, autonomy and the right to disagree.
 
-Contribution and licensing guidance will be clarified as the public research process develops.
+See [ADR template](decisions/ADR-TEMPLATE.md) before proposing a consequential architectural or methodological decision.
 
 ---
 

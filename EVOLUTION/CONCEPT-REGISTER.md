@@ -1,19 +1,20 @@
 # HEX — Concept Register
 
-**Status:** Initial register · v0.1  
+**Status:** Initial register · v0.2  
 **Purpose:** Track concepts without freezing their meanings or inventing origins.
 
 ## 1. Record structure
 
 Each concept entry should capture:
 
-- **Identifier:** stable short ID where useful.
+- **Identifier:** stable ID, e.g. `CON-0001`.
 - **Term:** current display form and variants.
 - **Origin:** earliest known source, with date confidence.
-- **Source wording:** direct formulation or a precise reference.
-- **Interpretations:** readings made after the source.
+- **Source wording:** direct formulation or precise reference.
+- **Knowledge type:** source statement, interpretation, philosophical proposition, normative commitment, hypothesis, model or result.
+- **Maturity:** exploratory, proposed, formalized, operationalized, under_test, supported, challenged, revised or deprecated.
+- **Operationalization:** not_started, partial, defined, tested or not_applicable, with explanation.
 - **Current formulation:** provisional working definition.
-- **Status:** source term, exploratory, proposed, formalized, tested or validated in a specified context.
 - **Relations:** related and contrasting concepts.
 - **Changes:** links to decisions and prior formulations.
 - **Open questions:** unresolved issues.
@@ -25,7 +26,7 @@ The repository already contains terms and working vocabularies in Λ and FLUX. T
 | Family | Terms / source locations | Initial note |
 |---|---|---|
 | Foundational assumptions | Λ, Λ-Axioms, Λ Intuitions | Review source wording and status before describing as axioms |
-| Ethics and agency | Λ/Λ Ethics | Preserve the original ethical texts and distinguish normative proposals |
+| Ethics and agency | Λ/Λ Ethics | Preserve original ethical texts and distinguish normative proposals |
 | Relations and composition | Field, Relation, Composition, Difference, Distinction | Terms appear in FLUX vocabulary and ontology extracts |
 | Dynamics | Transformation, Trajectory, Perturbation, State | Compare conceptual and computational uses |
 | Representation | Inscription, Model, Register, Lens | Examine how representation and observation are defined |
@@ -63,16 +64,19 @@ These are index stubs, not authoritative definitions:
 
 ## 4. Provenance and interpretation labels
 
-Use these labels when documenting a concept:
 - **SOURCE:** wording directly present in an identified source.
-- **INTERPRETATION:** an analytical reading of that source.
-- **PROPOSAL:** a new formulation introduced by later work.
-- **HYPOTHESIS:** a proposition requiring investigation.
-- **FORMALIZATION:** an explicit formal or computational definition.
-- **RESULT:** an outcome produced by a documented method.
+- **INTERPRETATION:** analytical reading of that source.
+- **PROPOSAL:** new formulation introduced by later work.
+- **HYPOTHESIS:** proposition requiring investigation.
+- **FORMALIZATION:** explicit formal or computational definition.
+- **RESULT:** outcome produced by a documented method.
 
 A concept may have several entries or formulations over time. Do not collapse them into a single timeless definition.
 
-## 5. Next step
+## 5. Canonical record
 
-Populate this register only after inspecting the relevant source files and corpus records. Record uncertainty rather than guessing an origin or date.
+The new [concepts/ register](../concepts/README.md) defines the required metadata and maturity vocabulary under [ADR-0001](../decisions/ADR-0001-git-as-canonical-traceability.md). This historical register remains available during the transition.
+
+## 6. Next step
+
+Populate concept records only after inspecting relevant source files and corpus records. Record uncertainty rather than guessing an origin or date.
