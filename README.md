@@ -1,153 +1,107 @@
-# HEX
+# HEX — Open Research Program
 
-**Experimental framework for formalizing, modeling, and executing transformations.** HEX is an experimental environment for developing a formal system in which distinctions, relations, transformations, and their observable traces can be represented, manipulated, tested, and eventually executed.
+**An evolving research program for relations, shared worlds, memory, agency and transformation.**
 
-## ❦ Early development / _experimental runtime_
+HEX investigates the conditions under which diverse agents produce, maintain, transmit and transform shared worlds through relations among perception, information, language, memory, agency, coordination and structures.
 
-HEX is currently in an exploratory stage. Conceptual clarity takes precedence over implementation volume.
+It connects philosophical inquiry, conceptual modeling, computational experimentation and collaborative research. Its architecture is designed to preserve provenance and the evolution of knowledge rather than present a finished theory or a closed system.
+
+> **Explicit · Auditable · Evolutionary**
+
+---
 
 ## ❦ What is HEX?
 
-HEX is an attempt to build a system capable of moving between:
+HEX is an interdisciplinary research program. It asks how shared worlds emerge and persist, how differences become consequential, and how collective coordination can develop without erasing autonomy or plurality.
 
-**Concepts ➜ Representation ➜ Operation ➜ Traceability ➜ Model ➜ Evidence**
+HEX does not assume that shared understanding requires identical perspectives. It investigates the conditions under which agents can relate, interpret, disagree and act together.
 
-The objective is not merely to create another programming language or simulation framework. HEX explores whether a minimal formal vocabulary can describe **how configurations become different configurations** while remaining:
+## ❦ Research framework
 
-➜ representable  
-➜ composable  
-➜ executable  
-➜ observable  
-➜ testable  
-➜ comparable
+The [HEX Research Framework v0.1](RESEARCH/HEX-RESEARCH-FRAMEWORK-v0.1.md) defines the program's object, central question, philosophical position, ethical commitments, research areas, methods, standards of rigor and initial pilot proposal.
 
-## ❦ Branch Structure & Workflow
+The six initial research areas are:
 
-HEX is organized into multiple branches, each representing a distinct experimental channel:
+1. Genesis of Worlds
+2. Memory and Persistence
+3. Language and Coordination
+4. Distributed Agency
+5. Adaptive Structures
+6. Technologies for Collective Augmentation
 
-**HEX** 𖣂 Reference nucleus / consolidated work.
+These areas are provisional. Their inclusion does not imply that every area has an active project or validated result.
 
-**RUN** ➜ Laboratory of performative execution.  
-**LIVE**  ➜ Laboratory of real-time interaction.  
-**FLUX** ➜ Laboratory of dynamic change.
+## ❦ Foundations and ethics
 
-**Workflow:**
+The foundations are working documents, not a closed doctrine:
 
-```text
-𖣂 HEX
-ᛝ ➜ 000-LIVE
-ᛝ ➜ 03-Runtime Binder
-ᛝ ➜ arena.ipynb
-```
+- [Philosophical Foundations](FOUNDATIONS/PHILOSOPHICAL-FOUNDATIONS.md)
+- [Research Position](FOUNDATIONS/RESEARCH-POSITION.md)
+- [Principles](FOUNDATIONS/PRINCIPLES.md)
+- [Architecture Map](FOUNDATIONS/ARCHITECTURE.md)
 
-**Branch:** `HEX`  
-**Runtime path:** `000-LIVE/03-Runtime Binder/arena.ipynb`
-
-This modular branching structure allows experimentation without compromising stability. Each branch embodies a conceptual role, while `HEX` remains the reference point for consolidated work.
-
-> **000-LIVE** currently contains a Binder-based experimental runtime.
-> 
-> **Notebook:** `000-LIVE/03-Runtime Binder/arena.ipynb`  
-> **Runtime:** Binder / Jupyter  
-> **Purpose:** to execute, observe, and document experimental transformations in a reproducible environment.  
-> **First functional checkpoint:** `binder-v0.1`
-
-## ❦ Languages & Tools
-
-Each branch is associated with a language or tool that reinforces its conceptual role.
-
-**HEX** ➜ TypeScript + Markdown  
-**RUN** ➜ Rust  
-**LIVE** ➜ p5.js / Processing | Binder / Jupyter Notebook  
-**FLUX** ➜ Go
-
-> Note: These associations are conceptual guidelines rather than strict requirements.  
-> Branches may use different languages or tools depending on the experiment.
-
-## ❦ Development Conventions
-
- Commits must be descriptive and traceable.
-
- Merges into `HEX` require prior validation through testing.
-
- Experimental branches should be periodically synchronized to avoid divergence.
-
- Documentation accompanies code to preserve conceptual clarity.
-
+HEX distinguishes unity from uniformity and coordination from obedience. Autonomy, consent, attribution, refusal, privacy, meaningful participation and the distribution of benefits are design concerns, not decorative additions.
 
 ## ❦ Architecture
 
-```text
-                 𒄆 HEX 𒄆
-                      ꫂ᭪
-            ┌───────────────────┐
-            │                   │
-            ‎ꫂ᭪݁                   ‎ꫂ᭪݁
-            Λ                  FLUX
-        foundations       concepts / patterns
-                              │
-                              ꫂ᭪
-                         Sequences
-                              │
-                              ꫂ᭪
-                             RUN
-                          execution
-                              │
-                              ꫂ᭪
-                             Src
-                              │
-                              ꫂ᭪
-                            LIVE
-                         perception
-                              │
-                              │
-      ᡕᠵデᡁ᠊╾━ EXPERIMENTAL LAYER ━╾━ᡕᠵデᡁ᠊
-                              │
-                              ꫂ᭪
-                    Experimental Runtime
-                              │
-                              ╰┈➤
-                           Binder
-                              │
-                              ╰┈➤
-                        arena.ipynb
-```
+`Λ → FLUX → Sequences → RUN → Src → LIVE`
 
-## ❦ Design Philosophy
+This is a readable orientation, not a mandatory linear pipeline. **Interfaces** mediate perception, interpretation, communication and intervention across layers. The experimental runtime and Binder are documented as parts of the existing LIVE/runtime environment.
 
-**The minimum criterion of the system is its capacity for simplification.**
+See [Architecture Map](FOUNDATIONS/ARCHITECTURE.md) for the diagram, component boundaries, repository mapping and limitations. Existing technical directories remain intact; this explanatory layer does not authorize a reorganization.
 
-A useful formalism should allow a phenomenon to be represented with fewer arbitrary assumptions while preserving the distinctions necessary for its transformation.
+## ❦ Research methods
 
-## ❦ Possible Development Stages
+HEX selects methods according to the type of question and claim:
 
- Phase I — Conceptualization
+- corpus and source analysis;
+- conceptual analysis and philosophical argument;
+- formal and mathematical modeling;
+- computational experimentation;
+- empirical and observational inquiry;
+- comparative, interdisciplinary and participatory research.
 
- Phase II — Formalization
+See [Research Areas](RESEARCH/RESEARCH-AREAS.md), [Methods](RESEARCH/METHODS.md) and [Open Questions](RESEARCH/OPEN-QUESTIONS.md).
 
- Phase III — Minimal Runtime
+A metaphor is not a mechanism. A simulation is not, by itself, evidence that a simulated process occurs in nature. Formal consistency does not establish empirical truth.
 
- Phase IV — Composition
+## ❦ Traceability and evolution
 
- Phase V — Simulation
+Git is the canonical system for documentary, conceptual, methodological and technical traceability under [ADR-0001](decisions/ADR-0001-git-as-canonical-traceability.md).
 
- Phase VI — Validation
+Research records are organized in:
 
- Phase VII — Expansion
+- `concepts/` — concept register
+- `decisions/` — ADRs and decision log
+- `foundations/` — source register and Λ provenance
+- `hypotheses/` — hypotheses
+- `experiments/` — protocols and results
+- `questions/` — research questions
 
+The existing [Evolution History](EVOLUTION/HISTORY.md), [Concept Register](EVOLUTION/CONCEPT-REGISTER.md) and [Decision Log](EVOLUTION/DECISION-LOG.md) remain available as historical and explanatory records during this transition.
 
-## ❦ Current Priority
+The working rule is:
 
-The immediate priority is **not to maximize functionality**, but to determine whether the conceptual core can be reduced to a sufficiently small set of coherent operations.
+**Preserve → Inventory → Relate → Interpret → Formalize → Test → Revise**
 
-## ❦ License
+Changes should add context rather than silently erase earlier meanings. The Git history remains part of the research record.
 
-License and contribution guidelines will be established as the project reaches a stable public-development stage.
+## ❦ Initial pilot
 
-## ❦ Project Status
+**FLUX-EXP-001 — When does a difference count?**
 
-**Experimental. Conceptual architecture and runtime in development.**
+A proposed computational pilot asks under what conditions a perturbation in a relational composition produces a distinguishable structural transformation. The protocol is not yet executed; no results are claimed.
 
-ᛝ **HEX begins.** ᡕᠵデᡁ᠊╾━ **WELKUM** 𒄆
+## ❦ Project status
+
+**Experimental and evolving.** The research framework and governance records are initial working documents. The complete source corpus has not yet been exhaustively inventoried. Existing concepts and technical artifacts have different maturity levels and must not be presented as equally validated.
+
+## ❦ Contributing
+
+Contributions should identify the question, relevant sources, proposed change, epistemic status and potential consequences. Preserve original wording when interpreting earlier materials. Respect attribution, consent, privacy, licenses, autonomy and the right to disagree.
+
+See [ADR template](decisions/ADR-TEMPLATE.md) before proposing a consequential architectural or methodological decision.
 
 ---
+
+ᛝ **HEX begins.** ᡕᠵデᡁ᠊╾━ **WELKUM** 𒄆
