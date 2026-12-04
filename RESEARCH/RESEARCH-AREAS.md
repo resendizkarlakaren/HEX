@@ -1,54 +1,86 @@
 # HEX — Research Areas
 
-**Status:** Initial map · v0.1  
-**Note:** Areas are provisional and may overlap. This map does not imply that every area has an active project or validated result.
+**Status:** Research map · v0.2  
+**Relationship:** HEX Research Framework v0.1  
+**Note:** The six lines below are the program's primary research organization. They are provisional and may overlap; they do not imply that every line has an active project or validated result.
 
-## 1. Perception and world-formation
+## 1. Genesis of Worlds
 
-Investigate how sensory input, attention, memory, interpretation, imagination, action and environmental feedback shape experienced worlds.
+Investigates how shared realities and structures of meaning emerge from partial perspectives, relations and distributed interpretations.
 
-Questions include: How do perspectives differ? How are experiences compared? What can be shared, measured or represented without erasing situated differences?
+Questions include:
+- How do shared realities emerge from situated and incomplete perspectives?
+- What conditions allow shared meaning without requiring identical interpretations?
+- How do symbolic systems, conventions and collective interpretation contribute to world-formation?
 
-## 2. Ontology of relations, fields and transformations
+## 2. Memory and Persistence
 
-Explore concepts such as field, relation, state, distinction, composition, difference, perturbation, inscription, trajectory and transformation.
+Investigates how systems maintain continuity while selecting, reorganizing and forgetting information.
 
-Work in this area should define terms carefully and distinguish philosophical vocabulary from formal structures that have been mathematically specified.
+Questions include:
+- How do people, artifacts and systems preserve knowledge across contexts?
+- Under what conditions can a recognizable trajectory persist through change?
+- How do archives, traditions, protocols and institutions enable or constrain transformation?
 
-## 3. Language, semantics and transduction
+## 3. Language and Coordination
 
-Study how experience and information are translated into language, symbols, models, interfaces and other forms. Examine how representations enable, constrain or redirect interpretation and action.
+Investigates how symbolic systems enable communication and coordinated action among agents with different interpretations.
 
-## 4. Memory, artifacts and distributed cognition
+Questions include:
+- What minimum shared understanding is needed for cooperation?
+- When do representations preserve, distort or create distinctions?
+- How do ambiguity, translation and conventions affect coordination?
 
-Investigate how knowledge is preserved and transformed across people, documents, diagrams, tools, repositories and computational environments. Emphasize provenance and the limits of each medium.
+## 4. Distributed Agency
 
-## 5. Formal and computational modeling
+Investigates how multiple agents can produce collective action without being reduced to a single central will.
 
-Develop minimal representations of states, relations, operators and transformations. Test consistency, composability, observability and limits through formal and computational methods.
+Questions include:
+- How is agency distributed across people, tools and institutions?
+- Which forms of coordination expand joint capacity while preserving individual decision-making?
+- How do governance, responsibility and disagreement shape collective action?
 
-## 6. Dynamic systems and patterns
+## 5. Adaptive Structures
 
-Explore sequences, feedback, emergence, continuity, perturbation and pattern formation. Distinguish illustrative simulations from models with validated correspondence to an external phenomenon.
+Investigates how organizations, networks, institutions and systems can change while retaining meaningful continuity.
 
-## 7. Agency, ethics and cooperation
+Questions include:
+- What conditions allow stability compatible with transformation?
+- How do feedback, perturbation and adaptation alter system organization?
+- Which properties should remain invariant, and who determines their relevance?
 
-Investigate autonomy, consent, responsibility, reciprocity, attribution, participation and the distribution of value in collaborative and technical systems.
+## 6. Technologies for Collective Augmentation
 
-## 8. Institutional and socio-economic systems
+Investigates technologies that extend perception, memory, agency and coordination without reducing participant autonomy.
 
-Explore how shared infrastructures can sustain open research, cooperation and maintenance over time. Treat governance and economic arrangements as design questions with real distributional consequences.
+Questions include:
+- How can a technology be evaluated beyond operational efficiency?
+- How do interfaces distribute visibility, control, interpretation and participation?
+- What technical and governance conditions support autonomy, consent, accessibility and reciprocity?
 
-## 9. Research infrastructure and reproducibility
+## Cross-cutting research domains
 
-Develop practices for versioning, documentation, experiment tracking, evaluation, archival preservation and open collaboration.
+The following domains support more than one research line. They are not additional primary lines:
+
+- relational ontology, fields and transformations;
+- perception, cognition and situated experience;
+- semantics, representation and transduction;
+- formal and mathematical modeling;
+- computational methods and dynamic systems;
+- ethics, autonomy and cooperation;
+- institutional and socio-economic systems;
+- research infrastructure, provenance and reproducibility.
 
 ## Relationship to repository environments
 
-- **Λ:** foundational notes, assumptions, intuitions and ethical explorations.
-- **000-FLUX:** conceptual vocabulary, patterns and candidate principles.
-- **000-LIVE:** perceptual and interactive manifestations.
-- **000-RUN:** execution, experimentation and testing.
-- **Src:** implementation materials nested within the current repository structure.
+- **Λ:** foundational notes, source material, assumptions, intuitions and ethical explorations.
+- **FLUX:** conceptual vocabulary, relations, patterns and candidate principles.
+- **Sequences:** transitions and processes.
+- **RUN:** execution, experimentation and testing.
+- **Src:** technical implementation and reproducibility.
+- **LIVE:** perceptible manifestations of runtime states and events.
+- **Interfaces:** mediation across the architecture.
 
-These descriptions are working interpretations of the existing repository. They do not rename or replace its current contents.
+These descriptions are working mappings. They do not imply that every component is fully implemented or validated.
+
+See the [HEX Research Framework v0.1](HEX-RESEARCH-FRAMEWORK-v0.1.md) and [Architecture Map](../FOUNDATIONS/ARCHITECTURE.md).
